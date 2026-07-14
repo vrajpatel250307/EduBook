@@ -1,0 +1,17 @@
+# Firebase — NEVER commit this, it contains your project credentials
+google-services.json
+
+# Android build outputs
+*.iml
+.gradle
+/local.properties
+/.idea
+/build
+/captures
+.externalNativeBuild
+.caches
+*.jks
+*.keystore
+
+# OS
+.DS_Store

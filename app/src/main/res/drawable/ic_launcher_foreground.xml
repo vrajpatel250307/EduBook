@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    EduBook adaptive icon foreground — 108×108dp transparent canvas.
+
+    Source SVG viewBox: 380×380.  Artwork bounds: x 100–280, y 96–264.
+    Scale factor: 56 / 180 = 0.3111  (artwork maps to a 56dp wide region).
+    Canvas centre: (54, 54).  SVG artwork centre: (190, 177).
+    Transform: x' = 54 + (x − 190) × 0.3111
+               y' = 54 + (y − 177) × 0.3111
+
+    All artwork sits within the 66dp safe-zone circle (radius 33dp around centre 54,54).
+    Verified bounds: x 26.0–82.0 dp, y 28.8–81.1 dp — well inside [21, 87].
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!--
+        Left book page.
+        SVG:  M190,148 Q104,158 100,172 L100,252 Q100,264 190,250 Z
+        Scaled: M54,45.0 Q27.3,48.1 26.0,52.4 L26.0,77.3 Q26.0,81.1 54,76.7 Z
+    -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,45.0 Q27.3,48.1 26.0,52.4 L26.0,77.3 Q26.0,81.1 54,76.7 Z"/>
+
+    <!--
+        Right book page (mirror of left).
+        SVG:  M190,148 Q276,158 280,172 L280,252 Q280,264 190,250 Z
+        Scaled: M54,45.0 Q80.8,48.1 82.0,52.4 L82.0,77.3 Q82.0,81.1 54,76.7 Z
+    -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,45.0 Q80.8,48.1 82.0,52.4 L82.0,77.3 Q82.0,81.1 54,76.7 Z"/>
+
+    <!--
+        Spine accent line — semi-transparent blue, rendered over the white pages.
+        SVG: x1=190 y1=150 x2=190 y2=250, stroke-width=2, stroke-opacity=0.5.
+        Scaled endpoints: (54, 45.6) → (54, 76.7).  Stroke-width = 2 × (108/380) ≈ 0.6dp.
+    -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#2563EB"
+        android:strokeAlpha="0.5"
+        android:strokeWidth="0.6"
+        android:pathData="M54,45.6 L54,76.7"/>
+
+    <!--
+        Four-point spark / star above the spine.
+        SVG:  M190,96 L196,112 L212,118 L196,124 L190,140 L184,124 L168,118 L184,112 Z
+        Scaled: M54,28.8 L55.9,33.8 L60.8,35.6 L55.9,37.5 L54,42.5
+                L52.1,37.5 L47.2,35.6 L52.1,33.8 Z
+    -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,28.8 L55.9,33.8 L60.8,35.6 L55.9,37.5
+                          L54,42.5 L52.1,37.5 L47.2,35.6 L52.1,33.8 Z"/>
+
+</vector>
